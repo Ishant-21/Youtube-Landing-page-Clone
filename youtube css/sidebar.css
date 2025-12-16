@@ -1,0 +1,32 @@
+.sidebar {
+    position:fixed;
+    background-color:white;
+    left:0;
+    bottom:0;
+    width:72px;
+    top:60px;
+    z-index:200;
+}
+
+.sidebar-icons {
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    height:70px;
+    justify-content:center;
+    align-items:center;
+    padding: 2px 0px 2px 0px;
+}
+
+.sidebar-icons:hover {
+    background-color:rgb(238, 238, 238);
+    cursor:pointer;
+}
+.sidebar-icons img {
+    height:24px;
+    padding-bottom:6px;
+}
+
+.sidebar-icons div{
+    font-size:10px;
+}
